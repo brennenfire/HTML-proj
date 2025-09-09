@@ -1,0 +1,42 @@
+.div-google
+{
+  margin-top: 100px;
+  display: inline-block;
+  text-align: center;
+}
+
+.google-logo
+{
+  width: 280px;
+  margin: auto;
+  display: block;
+}
+
+.search-bar
+{
+  font-size: 18px;
+  margin: auto;
+  display: block;
+  width: 500px;
+  margin-top: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 15px;
+  padding-right: 180px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+}
+
+button
+{
+  font-size: 16px;
+  margin-top: 40px;
+  border: none;
+  background-color: rgb(238, 238, 238);
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-right: 20px;
+  padding-left: 20px;
+  margin-right: 15px;
+}

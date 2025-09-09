@@ -1,0 +1,28 @@
+.img-profile
+{
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  vertical-align: middle;
+}
+
+.input-tweet
+{
+  vertical-align: middle;
+  border: none;
+  width: 220px;
+  padding-left: 10px;
+}
+
+.button-tweet
+{
+  vertical-align: middle;
+  background-color: rgb(95, 160, 235);
+  color: white;
+  border: none;
+  padding-bottom: 7px;
+  padding-top: 7px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 20px;
+}
